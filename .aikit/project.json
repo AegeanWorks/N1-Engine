@@ -54,5 +54,11 @@
     "aegean-license",
     "commercial-license"
   ],
-  "ui_required": true
+  "ui_required": true,
+  "archived": true,
+  "archived_at": "2026-11-08",
+  "archive_reason": "Retired after completing the full push-window audit; no further development planned",
+  "archive_repo": "AegeanWorks/N1-Engine",
+  "archive_description": "[ARCHIVED] A local-first, privacy-focused, and scientifically rigorous platform for personal N=1 experimentation.",
+  "archive_origin": "projects/N1-Engine"
 }
